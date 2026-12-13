@@ -11,6 +11,6 @@ jobs:
     name: paws ci --toolchain rust
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: mbround18/paws/actions/paws-up@f91d77adc8825af2f51707b74ba34d2587b197f0 # main
       - run: paws ci --toolchain rust
