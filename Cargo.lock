@@ -1195,11 +1195,11 @@ dependencies = [
 
 [[package]]
 name = "ecolor"
-version = "0.38.0"
+version = "0.38.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aa37fe156f296ffe69bb2a132b513cbe06075b3f8f8157179c06f9ea7b274c05"
+checksum = "ad0cd7b06ea90f9f9dc0170e86e3965fbef8361954f934dd1eefb0d966e75da5"
 dependencies = [
- "emath 0.38.0",
+ "emath 0.38.1",
 ]
 
 [[package]]
@@ -1245,15 +1245,15 @@ dependencies = [
 
 [[package]]
 name = "egui"
-version = "0.38.0"
+version = "0.38.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e31ec8afef9124ff0d878187fc02023e61af8823e328bbefd4a4c2b112ca438b"
+checksum = "45edb9465240e7d8b3837bacfeb690bce8bf9d8a63a02de7e6c1f8ae7285db26"
 dependencies = [
  "accesskit 0.25.2",
  "ahash",
  "bitflags 2.13.1",
- "emath 0.38.0",
- "epaint 0.38.0",
+ "emath 0.38.1",
+ "epaint 0.38.1",
  "itertools",
  "log",
  "nohash-hasher",
@@ -1311,9 +1311,9 @@ dependencies = [
 
 [[package]]
 name = "emath"
-version = "0.38.0"
+version = "0.38.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "38818ee44b05cd130535c99758d0c991286c052ffaccf4104d2a096698c7c906"
+checksum = "81529a8267210f2d5956e1b248113915992b98046a2815a1e3e9989bf30e2c75"
 
 [[package]]
 name = "enumflags2"
@@ -1355,13 +1355,13 @@ dependencies = [
 
 [[package]]
 name = "epaint"
-version = "0.38.0"
+version = "0.38.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "21e2d10b3623c6d8f717d1aade61137eda2a4c40d99d4ddb06395712d3a560ac"
+checksum = "7e3c896059bf64a121101c8f6c2f45d067f95a8856e197f31a1b362c3e7380ba"
 dependencies = [
  "ahash",
- "ecolor 0.38.0",
- "emath 0.38.0",
+ "ecolor 0.38.1",
+ "emath 0.38.1",
  "font-types 0.12.7",
  "harfrust 0.15.0",
  "log",
@@ -3185,7 +3185,7 @@ dependencies = [
  "clap",
  "dirs",
  "eframe",
- "egui 0.38.0",
+ "egui 0.38.1",
  "glam",
  "glyphon",
  "libc",
